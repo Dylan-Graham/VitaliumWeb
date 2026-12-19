@@ -8,17 +8,6 @@ Public website for the Vitalium app, served with GitHub Pages:
 
 Plain HTML and one stylesheet. No build step.
 
-## Before publishing
-
-Replace every placeholder:
-
-- `[YOUR FULL NAME]`
-- `[CONTACT EMAIL]`
-- `[RENDER REGION]` (the region of the Render service, shown in the Render dashboard)
-- `[RETENTION PERIOD]` (how long de-identified workout and reward records are kept)
-
-Find any that remain with `grep -n "\[" *.html`.
-
 ## Publishing
 
 1. The repository must be public for free GitHub Pages.
